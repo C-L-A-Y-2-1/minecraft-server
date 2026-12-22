@@ -1,0 +1,14 @@
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa
+id_ed25519
+
+# Minecraft runtime data
+/server-data/
+/backups/
+*.jar
+*.log

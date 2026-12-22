@@ -1,0 +1,10 @@
+services:
+  mc-server:
+    build: .
+    ports:
+      - "8888:25565"
+    volumes:
+      - "./server-data:/data"
+    restart: on-failure
+    environment:
+      - "JAVA_TOOL_OPTIONS=-Xms512M -Xmx1G"
