@@ -1,0 +1,14 @@
+services:
+
+  mc-server:
+    build: .
+    ports:
+      - "8888:25565"
+    volumes:
+      - "minecraft-data:/data"
+    restart: on-failure
+    env_file:
+      - .env
+
+volumes:
+  minecraft-data:
