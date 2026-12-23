@@ -16,4 +16,6 @@ RUN apt-get update \
 
 WORKDIR /data
 
-CMD ["java", "-jar", "/opt/minecraft/server.jar", "nogui"]
+COPY entrypoint.sh /usr/local/bin/entrypoint.sh
+
+ENTRYPOINT ["/bin/sh", "/usr/local/bin/entrypoint.sh"]
